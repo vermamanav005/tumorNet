@@ -1,0 +1,5 @@
+{
+    "test_acc": 98.55072463768116,
+    "val_acc": 98.36639439906651,
+    "target_achieved": false
+}
